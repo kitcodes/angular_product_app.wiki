@@ -1,5 +1,7 @@
 
-This application is based on Angular and JSON. All products will load to home page and product page using json object (view/js/products.json)
+This application is based on Angular and JSON. I have used "Mobile First" Approach for Styles.
+
+All products will load to home page and product page using json object (view/js/products.json)
 
 Due to Cross Domain Issues on Angular i have added NodeJS Application with NodeJS server for retrieve data from json files locally. Please install NodeJS Server and run app.js. ("**node app.js**")
 
