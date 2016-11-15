@@ -1,6 +1,7 @@
 Instructions
 
-**If you dont have node server please open "view/index.html" directly. (I have hosted json file on aws server)**
+**If you dont have node server please open "view/index.html" directly. 
+(I have hosted json file on aws server - [http://ec2-35-164-39-54.us-west-2.compute.amazonaws.com/](http://ec2-35-164-39-54.us-west-2.compute.amazonaws.com/))**
 
 
 If you can install node server please below instructions:
