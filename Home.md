@@ -1,3 +1,7 @@
+Instructions
+1. Install NodeJS Server
+2. Run Node Application ("node app.js on command line")
+3. Open view file and open index.html
 
 This application is based on Angular and JSON. I have used "Mobile First" Approach for Styles.
 
