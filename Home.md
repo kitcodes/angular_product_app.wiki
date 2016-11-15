@@ -5,15 +5,15 @@ Due to Cross Domain Issues on Angular i have added NodeJS Application with NodeJ
 
 Angular Functionalities used
 
-Home Page
+**Home Page**
 * Retrieve all product data from json file and display on home page.
 * View All images, titles and comment count dynalically from json file.
 
-Product Detail Page
+**Product Detail Page**
 * User can navigate to Product page by clicking product title. Product page will load data dynamically by checking url parameters from angular controller and view only selected product details with comments.
 * slider will work only if selected product has multiple images (Please check 1st product from home page list), For other Products, it will view only product image thumbnail.
 
-Product Search Page
+**Product Search Page**
 * Trends label data will retrieve from trends.json file (view/js/trends.json).
 * Range Slider is working for touch events.
 
