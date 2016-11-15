@@ -4,11 +4,13 @@ Instructions
 
 
 If you can install node server please below instructions:
+
 **1.** Install NodeJS Server
 
 **2.** Run Node Application ("node app.js on command line")
 
 **3.** Open "view/js/ang_controller" and replace commented urls with existing urls.
+
 
 
 This application is based on Angular and JSON. I have used "Mobile First" Approach for Styles.
